@@ -39,6 +39,7 @@ Estudante de **Sistemas de Informação** na **UTFPR**, com foco em **Análise d
 * **Extensão & Pesquisa:** Atuação em projetos de computação desplugada, letramento digital e análise de dados acadêmicos.
 
 ---
+![Snake animation](https://github.com/danielbped/danielbped/blob/output/github-contribution-grid-snake.svg)
 
 ###  Onde me encontrar
 
