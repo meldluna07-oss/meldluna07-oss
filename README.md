@@ -1,10 +1,10 @@
-### Olá! Eu sou a Maria Eduarda 👋
+### Olá! Eu sou a Maria Eduarda!
 
 Estudante de **Sistemas de Informação** na **UTFPR**, com foco em **Análise de Dados**, **Desenvolvimento Frontend**, **Pesquisa** e projetos de **Educação e Extensão** voltados para ampliar a presença de meninas e mulheres na computação.
 
 ---
 
-### 🛠️ Tecnologias e Ferramentas
+###  Tecnologias e Ferramentas
 
 **Dados & Banco de Dados**
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -24,7 +24,7 @@ Estudante de **Sistemas de Informação** na **UTFPR**, com foco em **Análise d
 
 ---
 
-### 📌 Projetos em Destaque
+###  Projetos em Destaque
 
 * **Análise Exploratória — Saúde Mental (CAPS / RAAS):** Estudo de dados públicos sobre demanda de atendimento em saúde mental em Curitiba e Região Metropolitana utilizando Python.
 * **VetClinic:** Protótipo full-stack de gestão para clínica veterinária desenvolvido com HTML, CSS, JavaScript, Java Spring Boot e Firebase.
@@ -32,7 +32,7 @@ Estudante de **Sistemas de Informação** na **UTFPR**, com foco em **Análise d
 
 ---
 
-### 📫 Onde me encontrar
+###  Onde me encontrar
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/maria-eduarda-lima-duarte-5a0307313)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:meldluna.07@gmail.com)
